@@ -1,0 +1,21 @@
+model,class,precision,recall,f1,support
+Qwen3-8B (4-bit),favor,0.5714,0.7059,0.6316,34
+Qwen3-8B (4-bit),against,0.4808,0.7353,0.5814,34
+Qwen3-8B (4-bit),neutral,0.625,0.1471,0.2381,34
+Qwen3-8B (4-bit),OVERALL (accuracy),,,0.5294,102
+Qwen3-8B (4-bit),OVERALL (macro-F1),,,0.4837,102
+Llama-3.1-8B-Instruct (4-bit),favor,0.5349,0.6765,0.5974,34
+Llama-3.1-8B-Instruct (4-bit),against,0.48,0.7059,0.5714,34
+Llama-3.1-8B-Instruct (4-bit),neutral,0.8889,0.2353,0.3721,34
+Llama-3.1-8B-Instruct (4-bit),OVERALL (accuracy),,,0.5392,102
+Llama-3.1-8B-Instruct (4-bit),OVERALL (macro-F1),,,0.5136,102
+Gemma-3-4B-IT (4-bit),favor,0.6786,0.5588,0.6129,34
+Gemma-3-4B-IT (4-bit),against,0.4762,0.8824,0.6186,34
+Gemma-3-4B-IT (4-bit),neutral,0.7273,0.2353,0.3556,34
+Gemma-3-4B-IT (4-bit),OVERALL (accuracy),,,0.5588,102
+Gemma-3-4B-IT (4-bit),OVERALL (macro-F1),,,0.529,102
+Gemma-4-12B-it (4-bit),favor,0.7931,0.6765,0.7302,34
+Gemma-4-12B-it (4-bit),against,0.537,0.8529,0.6591,34
+Gemma-4-12B-it (4-bit),neutral,0.8421,0.4706,0.6038,34
+Gemma-4-12B-it (4-bit),OVERALL (accuracy),,,0.6667,102
+Gemma-4-12B-it (4-bit),OVERALL (macro-F1),,,0.6643,102
