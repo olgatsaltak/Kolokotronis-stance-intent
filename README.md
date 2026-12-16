@@ -38,7 +38,7 @@ The notebooks were written for Google Colab and read their inputs from a Google 
 
 - **Hardware:** a single GPU (T4 for the benchmarks, T4 or L4 for the later tasks). Models are loaded in 4-bit through bitsandbytes, with greedy decoding.
 - **Hugging Face:** the gated models (Gemma, Llama) need a Hugging Face access token. Each notebook has `login("X")`; replace `"X"` with your own token.
-- **DeepSeek:** `T4_Stance_Commercial` needs a DeepSeek API key in place of the placeholder. The model was called through the `deepseek-chat` alias on 27 October 2026; the provider updates the model behind this alias, so later runs may differ.
+- **DeepSeek:** `T4_Stance_Commercial` needs a DeepSeek API key in place of the placeholder. DeepSeek-V4.1-Flash-1017 was called through the `deepseek-chat` alias on 27 October 2026; the provider updates the model behind this alias, so later runs may differ.
 - **Retrieval:** Greek Wikipedia through `wikipedia-api`, and the sentence-transformers model `paraphrase-multilingual-MiniLM-L12-v2`.
 
 ## Sources and licences
